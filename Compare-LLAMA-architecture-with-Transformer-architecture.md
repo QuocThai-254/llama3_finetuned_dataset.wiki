@@ -1,12 +1,14 @@
 # Table of contents
 
 1. [About](#about)
+2. [Transformer](transformer)
+3. [Llama](#llama)
 
 ## About
 
 This wiki page was created with the purpose of storing the knowledge and research about the model architecture, cooperation, and their application in real-life projects.
 
-## Transformer architecture
+## Transformer
 
 ### Why do we need Transformer while already had the RNN or LSTM?
 
