@@ -28,13 +28,22 @@ Since the Transformer model has 2 parts: encoder and decoder, for each specific 
 
 For the Classification, Text Generation task: only use the encoder since this part helps to extract the features of the sentence that is the signature to classify them to each other. 
 
-For the Translation or mask sentence: both encoder and decoder are used for by taking the input sentence to train and provide the suitable result.
+For the Translation or mask sentence: both encoder and decoder are used for by taking the input sentence to train and provide a suitable result.
 
 ## Llama
 
 ### Why do we need Llama?
 
+Since the positional embedding just provides the fixed distance to represent the difference between 2 tokens, but if we add some tokens to the head or tail of the sentence. The token still has the same meaning but there will change in the vector embedding. The rotary positional embedding helps to solve this problem, the distance between 2 tokens will not change.
+
+![image](https://github.com/QuocThai-254/llama3_finetuned_dataset/assets/79305331/9b582347-6e37-46e0-a79b-2926f05730f6)
+
 ### Architecture
+
+![3478c5cb-6296-4fa5-9a3c-03291bb3b013](https://github.com/QuocThai-254/llama3_finetuned_dataset/assets/79305331/e414e0c8-2ff7-451f-812e-853e0b7e9a51)
+
+Basically, the architecture of Llama is nearly the same as the Transformer, there are some changes in Norm and the activation function. But the vital change is in the attention head, with the help of rotary positional embedding and RV Cache multi-head attention. Since this is the mostly used for the text generation task, Llama only pay attention to generate the next token so using the RV cache method helps to save the memory as well as the calculation time.
 
 ### Application
 
+Definitely it is used for the text generation task such as chatbot. 
