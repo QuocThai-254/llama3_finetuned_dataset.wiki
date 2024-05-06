@@ -49,3 +49,7 @@ Basically, the architecture of Llama is nearly the same as the Transformer, ther
 ### Application
 
 Definitely it is used for the text generation task such as chatbot. 
+
+# References
+[Llama architecture explained](https://www.youtube.com/watch?v=Mn_9W1nCFLo&t=2609s)
+[Rotary position embedding](https://www.youtube.com/watch?v=o29P0Kpobz0&t=546s)
